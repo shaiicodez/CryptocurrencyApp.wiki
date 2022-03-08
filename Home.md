@@ -45,6 +45,11 @@ invoke function with loading and error handling
 ### 5. Setting up dependency injection
 it helps us making our repositories replaceable. it is basically an object used to represent objects and avoid making them hardcoded. easy to test fake dependencies/objects.
 using dagger mosule and hilt install in and singleton components. 
+create di > AppModule object 
+create CoinApplication.kt and add it to manifest, name = CoinApplication.kt 
 ### 6. Implementing the ViewModels
+inside the presentation folder,
+implement Get Coins and Coin details viewmodels 
 ### 7. Coin list screen
+create the composible of the screen. 
 ### 8. Coin detail screen
